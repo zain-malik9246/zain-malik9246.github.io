@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Happy Birthday, Haadi!</title>
+  <meta name="description" content="A fiery birthday card for Haadi 🎂🔥" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="flame-field" aria-hidden="true"></div>
+
+  <main class="card" role="main">
+    <header class="hero">
+      <h1>Happy Birthday, <span class="name">Haadi</span>! 🎉</h1>
+      <p class="tagline">
+        Wishing the happiest day to a bright, <strong>blonde</strong> birthday star!
+      </p>
+    </header>
+
+    <section class="row">
+      <div class="col art">
+        <!-- Simple SVG illustration of a blonde boy -->
+        <svg class="boy" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-label="Smiling blonde boy illustration">
+          <defs>
+            <radialGradient id="glow" cx="50%" cy="30%" r="70%">
+              <stop offset="0%" stop-color="#fff7d6" stop-opacity="1"/>
+              <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <circle cx="120" cy="120" r="110" fill="url(#glow)" opacity="0.7"/>
+          <!-- Hair -->
+          <path d="M60 85 q60 -55 120 0 v35 H60z" fill="#f5d142"/>
+          <!-- Face -->
+          <circle cx="120" cy="130" r="55" fill="#ffddb3" stroke="#e0b88e" stroke-width="3"/>
+          <!-- Eyes -->
+          <circle cx="100" cy="125" r="6" fill="#2b2b2b"/>
+          <circle cx="140" cy="125" r="6" fill="#2b2b2b"/>
+          <!-- Smile -->
+          <path d="M95 150 q25 22 50 0" stroke="#9c5b2a" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <!-- Shirt -->
+          <rect x="80" y="175" width="80" height="40" rx="10" fill="#4f46e5"/>
+        </svg>
+      </div>
+      <div class="col msg">
+        <div class="blessing">
+          <span class="cross" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 3h4v6h6v4h-6v8h-4v-8H4V9h6z" fill="currentColor"/>
+            </svg>
+          </span>
+          <p><strong>He loves Jesus</strong> — may your year overflow with joy, kindness, and light. 🙏</p>
+        </div>
+
+        <div class="cake" aria-label="Birthday cake with candles">
+          <div class="plate"></div>
+          <div class="layer layer-1"></div>
+          <div class="layer layer-2"></div>
+          <div class="candles" aria-hidden="true"></div>
+        </div>
+
+        <button id="partyBtn" class="btn">Start the party 🎊</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Made with love, confetti, and lots of <span class="hot">🔥 flames 🔥</span>.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
